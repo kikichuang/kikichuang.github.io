@@ -90,7 +90,7 @@ footer { border-top: 1px solid var(--line); display: flex; justify-content: spac
 @media (max-width: 48rem) {
   #life .life-groups { padding-inline-start: 1rem; }
 }
-footer.wrap { justify-content: center; }
+footer.wrap { justify-content: flex-start; }
 .back-top { display: inline-flex; align-items: center; gap: .4rem; min-height: 2.75rem; }
 .back-top svg { width: 1rem; height: 1rem; }
 

@@ -120,6 +120,16 @@ function render(locale) {
   for (const id of ["name", "biography", "focus", "scan"]) {
     byId(id).textContent = copy[id];
   }
+  const schoolName = locale === "zh-Hans" ? "厦门大学法学院" : "廈門大學法學院";
+  const schoolStart = copy.biography.indexOf(schoolName);
+  if (schoolStart >= 0) {
+    const school = element("span", schoolName, "biography-school");
+    byId("biography").replaceChildren(
+      copy.biography.slice(0, schoolStart),
+      school,
+      copy.biography.slice(schoolStart + schoolName.length)
+    );
+  }
   byId("cv-label").textContent = copy.cv;
   byId("cycling-caption").textContent = copy.cyclingCaption;
   byId("team-caption").textContent = copy.teamCaption;

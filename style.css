@@ -205,7 +205,6 @@ footer { padding-block: 1.4rem 2.2rem; }
   .hero { flex-direction: column; align-items: flex-start; gap: 1rem; }
   .hero > div { width: 100%; }
   .portrait { width: min(100%, 11rem); }
-  #biography { font-size: 1.08rem; text-wrap: balance; }
 }
 @media (max-width: 480px) {
   .toolbar { padding: .25rem .35rem; }
@@ -288,4 +287,9 @@ footer { padding-block: 1.4rem 2.2rem; }
 @media (max-width: 420px) {
   .life-photos.team-gallery { grid-template-columns: minmax(0, 1fr); }
 
+}
+.biography-school { white-space: nowrap; }
+@media (max-width: 600px) {
+  :root[lang^="zh"] .hero-intro { --intro-font-size: clamp(.875rem, 4.2vw, 1.08rem); }
+  :root[lang^="zh"] #biography { text-wrap: wrap; }
 }

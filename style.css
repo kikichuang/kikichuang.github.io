@@ -285,20 +285,15 @@ footer { padding-block: 1.4rem 2.2rem; }
 .practice-feature figure, .book-feature figure { margin: 0; }
 .practice-feature figure { max-width: 34rem; margin-top: .65rem; }
 .practice-feature img, .book-feature img { width: 100%; height: auto; border-radius: .35rem; }
-.book-feature {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 8rem);
-  align-items: start;
-  gap: .75rem 1.25rem;
-  margin-top: 1rem;
-}
-.book-feature p { margin: 0; }
+.book-feature { margin-top: 1rem; }
+.book-feature p { margin: 0 0 .65rem; }
 @media (max-width: 480px) {
-  .book-feature { grid-template-columns: 1fr; }
-  .book-feature figure { max-width: 8rem; }
+  .book-feature { margin-top: 1rem; }
+  .book-feature figure { width: 100%; }
 }
 .book-feature img {
   display: block;
+  max-height: 34rem;
   aspect-ratio: 4 / 3;
   object-fit: contain;
   object-position: center;

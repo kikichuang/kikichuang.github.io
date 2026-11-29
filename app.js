@@ -22,7 +22,7 @@ const content = {
     cyclingCaption: "在台上进行动感单车教学",
     teamCaption: "与单车队老师、同学合影（二排左二）",
     fair: ["第25届中国国际投资贸易洽谈会·海联会客厅", "2025 年 9 月 · 翻译志愿者", "为「英国专业服务赋能中企出海」主题活动提供现场口译，协助中英嘉宾交流与商务对接。", "投洽会海联会客厅活动合影（左三）"],
-    book: ["参与团结出版社教学指导手册《学会共处：同理心与慎辨性思维的养成》的翻译，负责主题二「有感知能力的生命体」及相关资料的整理与编译。", "《学会共处》教学指导手册第六册封面", "志愿者致谢节选（庄乃汇）"],
+    book: ["参与团结出版社教学指导手册《学会共处：同理心与慎辨性思维的养成》的翻译，负责主题二「有感知能力的生命体」及相关资料的整理与编译。", "《学会共处：同理心与慎辨性思维的养成》封面", "节选自《学会共处：同理心与慎辨性思维的养成》"],
   },
   "zh-Hant": {
     name: "莊迺彙", alternateName: "庄乃汇", biography: "來自台灣，目前就讀於廈門大學法學院。",
@@ -47,7 +47,7 @@ const content = {
     cyclingCaption: "在台上進行飛輪教學",
     teamCaption: "與單車隊老師、同學合影（第二排左二）",
     fair: ["第25屆中國國際投資貿易洽談會・海聯會客廳", "2025 年 9 月 · 翻譯志工", "為「英國專業服務賦能中企出海」主題活動提供現場口譯，協助中英來賓交流與商務對接。", "投洽會海聯會客廳活動合影（左三）"],
-    book: ["參與團結出版社教學指導手冊《學會共處：同理心與慎辨性思維的養成》的翻譯，負責主題二「有感知能力的生命體」及相關資料的整理與編譯。", "《學會共處》教學指導手冊第六冊封面", "志工致謝節選（庄乃汇）"],
+    book: ["參與團結出版社教學指導手冊《學會共處：同理心與慎辨性思維的養成》的翻譯，負責主題二「有感知能力的生命體」及相關資料的整理與編譯。", "《学会共处：同理心与慎辨性思维的养成》封面", "節選自《学会共处：同理心与慎辨性思维的养成》"],
   },
   en: {
     name: "Naihui Chuang", alternateName: "莊迺彙", biography: "I am from Taiwan and currently study at Xiamen University School of Law.",
@@ -72,7 +72,7 @@ const content = {
     cyclingCaption: "Teaching an indoor cycling class on stage",
     teamCaption: "With the cycling team’s instructors and students (second row, second from left)",
     fair: ["25th China International Fair for Investment and Trade · Hailian Global Lounge", "Sep 2025 · Volunteer interpreter", "Provided on-site interpreting for a session on UK professional services for Chinese companies expanding overseas, supporting exchanges and business introductions between Chinese and UK guests.", "Group photo at the Hailian Global Lounge event (third from left)"],
-    book: ["Volunteered as a translator for Learning to Live Together: Developing Empathy and Critical Thinking, a teaching guide published by Tuanjie Press. Translated Theme 2, “Sentient Beings,” and helped organise and compile supporting materials.", "Cover of Learning to Live Together, volume 6", "Volunteer acknowledgements excerpt (Naihui Chuang)"],
+    book: ["Volunteered as a translator for Learning to Live Together: Developing Empathy and Critical Thinking, a teaching guide published by Tuanjie Press. Translated Theme 2, “Sentient Beings,” and helped organise and compile supporting materials.", "Cover of 《学会共处：同理心与慎辨性思维的养成》", "Excerpt from 《学会共处：同理心与慎辨性思维的养成》"],
   },
 };
 

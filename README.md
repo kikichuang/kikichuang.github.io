@@ -1,50 +1,12 @@
-# Naihui Chuang personal homepage - local build
+# 莊迺彙 · Naihui Chuang
 
-This folder contains the first local implementation of the single-page academic homepage defined in:
+[个人主页](https://kikichuang.github.io/)由 GitHub Pages 从 `main` 分支根目录发布。
 
-`../交付文件/庄乃汇个人主页完整方案与开发交接.md`
+- `index.html`：页面结构和资源引用
+- `style.css`：响应式布局与主题
+- `app.js`：简体中文、繁体中文、英文内容及页面交互
+- `assets/`：主页使用的简历 PDF 和图片
 
-## Current status
+本地可在仓库根目录运行 `python -m http.server 8000`，再打开 `http://localhost:8000/`。
 
-- Local development only; not connected to GitHub and not published.
-- Complete Simplified Chinese, Traditional Chinese, and English content.
-- In-place language switching with remembered preference.
-- Light and dark themes with remembered preference.
-- Responsive one-page layout with no tabs, router, gallery, form, or analytics.
-- The mini program appears only as evidence within the fitness-association leadership entry.
-- Only the mini-program code has been copied into the site. Private application materials and third-party images are excluded.
-
-## Local preview
-
-Serve the `dist` folder with any local static-file server, then open its local URL. No dependency installation or build step is required.
-
-## Files
-
-```text
-site/
-├─ dist/
-│  ├─ index.html
-│  ├─ styles.css
-│  ├─ app.js
-│  └─ assets/mini-program-code.jpg
-├─ qa-output/             # local visual-check screenshots
-├─ qa-screenshots.cjs     # optional local visual-check script
-└─ README.md
-```
-
-## Before public release
-
-1. Add an approved real hero portrait.
-2. Add an approved fitness-leadership photograph.
-3. Confirm and process one fieldwork photograph.
-4. Decide whether a child-safe volunteer photograph or an activity-preparation photograph will be used.
-5. Test the mini-program code with an external account and confirm the relationship between “单车英雄” and “车轮上的节拍.”
-6. Remove metadata from all public photographs and confirm third-party permissions.
-7. Review the compiled/public folder to ensure no application evidence has been copied into it.
-
-Do not publish this folder until the user explicitly authorizes deployment.
-
-
-## Homepage image workflow
-
-Resize and compress every image before adding or replacing it on the homepage. Keep originals outside the deployed assets. Use only the optimized files in markup, set intrinsic dimensions, and lazy-load below-the-fold images. Preserve QR code readability when compressing.
+新增或替换照片时，先缩放并压缩，只提交网页使用的版本。填写图片原始宽高，首屏以下的照片使用延迟加载。替换小程序码后检查能否扫码。修改 CSS 或 JS 后，同步更新 `index.html` 中对应的资源版本参数。

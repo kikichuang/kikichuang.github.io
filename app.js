@@ -15,16 +15,10 @@ const content = {
       ["厦门市思明区人民检察院", "2026 年 6–8 月 · 检察实习生"],
       ["北京德恒（珠海）律师事务所", "2026 年 1–2 月 · 法律实习生"],
     ],
-    cv: "简历", lifeLabels: ["公益与倡导", "校园参与", "个人兴趣"],
-    life: [
-      ["生命关怀教育与志愿服务", "宁夏海原夏令营 · 行动亚洲二十周年活动"],
-      ["动物福利与国际兽医交流", "西安 · 苏州"],
-      ["厦门大学法学院学生会文娱部副部长", "演出筹备与现场协调"],
-      ["班级心理委员", "同伴支持与班级活动"],
-      ["可持续生活倡导", "「植物先行」青年讨论会 · 校园主题分享"],
-      ["音乐与运动", "钢琴 · 二胡 · 截拳道 · 网球"],
-      ["厦门大学健身社社长", "动感单车与「车轮上的节拍」"],
-    ],
+    cv: "简历",
+    lifeLabels: ["生命关怀与公益", "动感单车", "音乐与运动"],
+    lifeNotes: ["在宁夏海原夏令营参与生命关怀教育，也曾在校园与同学分享可持续生活议题。", "在厦门大学健身社带领动感单车课。和单车有关的另一个小项目，叫「车轮上的节拍」。", "课余喜欢弹钢琴、拉二胡，也练截拳道、打网球。"],
+    photoCaptions: ["在宁夏海原夏令营讲授生命关怀教育", "向小孩子进行生命关怀内容分享"],
   },
   "zh-Hant": {
     name: "莊迺彙", alternateName: "庄乃汇", biography: "來自台灣，目前在廈門大學法學院讀大學部。",
@@ -42,16 +36,10 @@ const content = {
       ["廈門市思明區人民檢察院", "2026 年 6–8 月 · 檢察實習生"],
       ["北京德恆（珠海）律師事務所", "2026 年 1–2 月 · 法律實習生"],
     ],
-    cv: "履歷", lifeLabels: ["公益與倡議", "校園參與", "個人興趣"],
-    life: [
-      ["生命關懷教育與志工服務", "寧夏海原夏令營 · 行動亞洲二十週年活動"],
-      ["動物福利與國際獸醫交流", "西安 · 蘇州"],
-      ["廈門大學法學院學生會文娛部副部長", "演出籌備與現場協調"],
-      ["班級心理委員", "同儕支持與班級活動"],
-      ["永續生活倡議", "「植物先行」青年討論會 · 校園主題分享"],
-      ["音樂與運動", "鋼琴 · 二胡 · 截拳道 · 網球"],
-      ["廈門大學健身社社長", "飛輪課程與「車輪上的節拍」"],
-    ],
+    cv: "履歷",
+    lifeLabels: ["生命關懷與公益", "飛輪", "音樂與運動"],
+    lifeNotes: ["在寧夏海原夏令營參與生命關懷教育，也曾在校園與同學分享永續生活議題。", "在廈門大學健身社帶領飛輪課。和飛輪有關的另一個小專案，叫「車輪上的節拍」。", "課餘喜歡彈鋼琴、拉二胡，也練截拳道、打網球。"],
+    photoCaptions: ["在寧夏海原夏令營講授生命關懷教育", "向小孩子進行生命關懷內容分享"],
   },
   en: {
     name: "Naihui Chuang", alternateName: "莊迺彙", biography: "I am from Taiwan and currently study law as an undergraduate at Xiamen University.",
@@ -69,16 +57,10 @@ const content = {
       ["Siming District People's Procuratorate, Xiamen", "Jun–Aug 2026 · Prosecution intern"],
       ["DeHeng Law Offices, Zhuhai", "Jan–Feb 2026 · Legal intern"],
     ],
-    cv: "CV", lifeLabels: ["Volunteering and advocacy", "Campus involvement", "Interests"],
-    life: [
-      ["Life education and volunteering", "Haiyuan summer camp · ACTAsia's twentieth anniversary"],
-      ["Animal welfare and veterinary exchange", "Xi'an · Suzhou"],
-      ["Deputy Head of Arts and Entertainment, Law Student Union", "Event planning and coordination"],
-      ["Class Wellbeing Representative", "Peer support and class activities"],
-      ["Sustainable Living", "Plant Forward youth discussion · Campus talk"],
-      ["Music and Sport", "Piano · Erhu · Jeet Kune Do · Tennis"],
-      ["President, Xiamen University Fitness Association", "Indoor cycling and Rhythm on Wheels"],
-    ],
+    cv: "CV",
+    lifeLabels: ["Life education and volunteering", "Indoor cycling", "Music and sports"],
+    lifeNotes: ["Activities include teaching at the Haiyuan summer camp in Ningxia and discussing sustainable living with fellow students on campus.", "Beyond leading indoor cycling classes at Xiamen University, Naihui also worked on a cycling mini program called Rhythm on Wheels.", "Off campus and between classes, Naihui enjoys playing the piano and erhu, practicing Jeet Kune Do, and playing tennis."],
+    photoCaptions: ["Teaching life education at the Haiyuan summer camp in Ningxia", "Sharing life education with children"],
   },
 };
 
@@ -152,17 +134,18 @@ function render(locale) {
     section.querySelector("h2").textContent = copy.labels[index + 1];
     if (id !== "life") renderEntries(section, copy[id], "h3");
   });
-  const [education, animals, arts, wellbeing, sustainability, interests, cycling] = copy.life;
-  const volunteering = byId("volunteering");
-  const campus = byId("campus");
-  const hobbies = byId("interests");
-  [volunteering, campus, hobbies].forEach((group, index) => {
+  const groups = ["volunteering", "campus", "interests"];
+  groups.forEach((id, index) => {
+    const group = byId(id);
     group.querySelector("h3").textContent = copy.lifeLabels[index];
+    group.querySelector("p").textContent = copy.lifeNotes[index];
   });
-  renderEntries(volunteering, [education, animals, sustainability], "h4");
-  renderEntries(campus, [cycling, arts, wellbeing], "h4");
-  hobbies.querySelector(".interest-list").textContent = interests[1];
-  document.querySelectorAll("main img").forEach((img, index) => { img.alt = copy.images[index]; });
+  document.querySelectorAll(".life-photos figcaption").forEach((caption, index) => {
+    caption.textContent = copy.photoCaptions[index];
+  });
+  document.querySelectorAll(".portrait, .cycling img").forEach((img, index) => {
+    img.alt = copy.images[index];
+  });
 }
 
 const savedLanguage = loadPreference("naihui-preview-language", "zh-Hans");

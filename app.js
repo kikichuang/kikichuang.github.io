@@ -128,6 +128,7 @@ function render(locale) {
   const copy = content[locale];
   document.documentElement.lang = locale;
   document.title = copy.name;
+  byId("brand").textContent = copy.name;
   for (const id of ["name", "biography", "focus", "scan"]) {
     byId(id).textContent = copy[id];
   }

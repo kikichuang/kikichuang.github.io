@@ -282,8 +282,8 @@ footer { padding-block: 1.4rem 2.2rem; }
   :root[lang^="zh"] .hero-intro { --intro-font-size: clamp(.875rem, 4.2vw, 1.08rem); }
   :root[lang^="zh"] #biography { text-wrap: wrap; }
 }
-.practice-content { min-width: 0; }
-.practice-feature { margin-top: 1.25rem; }
+.practice-content { display: grid; gap: var(--space-group); min-width: 0; }
+
 .practice-feature figure, .book-feature figure { margin: 0; }
 .practice-feature figure { max-width: 34rem; margin-top: .65rem; }
 .practice-feature img, .book-feature img { width: 100%; height: auto; border-radius: .35rem; }

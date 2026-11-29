@@ -21,7 +21,7 @@ const content = {
     photoCaptions: ["在宁夏海原夏令营讲授生命关怀教育", "向小孩子进行生命关怀内容分享", "在西安参加动物福利兽医工作坊，与参会者合影", "在行动亚洲二十周年活动上分享生命关怀教育经历", "与国际志愿者共同主持活动", "获颁「生命关怀下一代行动奖」"],
     cyclingCaption: "在台上进行动感单车教学",
     teamCaption: "与单车队老师、同学合影（二排左二）",
-    fair: ["第25届中国国际投资贸易洽谈会·海联会客厅", "厦门 · 2025年9月9日 · 翻译志愿者", "为「英国专业服务赋能中企出海」主题活动提供现场口译，协助中英嘉宾交流与商务对接。", "投洽会海联会客厅活动合影（左三）"],
+    fair: ["第25届中国国际投资贸易洽谈会·海联会客厅", "2025 年 9 月 9 日 · 翻译志愿者", "为「英国专业服务赋能中企出海」主题活动提供现场口译，协助中英嘉宾交流与商务对接。", "投洽会海联会客厅活动合影（左三）"],
     book: ["参与团结出版社教学指导手册《学会共处：同理心与慎辨性思维的养成》的翻译，负责主题二「有感知能力的生命体」及相关资料的整理与编译。", "《学会共处》教学指导手册第六册封面", "志愿者致谢节选（庄乃汇）"],
   },
   "zh-Hant": {
@@ -46,7 +46,7 @@ const content = {
     photoCaptions: ["在寧夏海原夏令營講授生命關懷教育", "向小孩子進行生命關懷內容分享", "在西安參加動物福利獸醫工作坊，與活動夥伴合影", "在行動亞洲二十週年活動上分享生命關懷教育經歷", "與國際志工共同主持活動", "獲頒「生命關懷下一代行動獎」"],
     cyclingCaption: "在台上進行飛輪教學",
     teamCaption: "與單車隊老師、同學合影（第二排左二）",
-    fair: ["第25屆中國國際投資貿易洽談會・海聯會客廳", "廈門 · 2025年9月9日 · 翻譯志工", "為「英國專業服務賦能中企出海」主題活動提供現場口譯，協助中英來賓交流與商務對接。", "投洽會海聯會客廳活動合影（左三）"],
+    fair: ["第25屆中國國際投資貿易洽談會・海聯會客廳", "2025 年 9 月 9 日 · 翻譯志工", "為「英國專業服務賦能中企出海」主題活動提供現場口譯，協助中英來賓交流與商務對接。", "投洽會海聯會客廳活動合影（左三）"],
     book: ["參與團結出版社教學指導手冊《學會共處：同理心與慎辨性思維的養成》的翻譯，負責主題二「有感知能力的生命體」及相關資料的整理與編譯。", "《學會共處》教學指導手冊第六冊封面", "志工致謝節選（庄乃汇）"],
   },
   en: {
@@ -71,7 +71,7 @@ const content = {
     photoCaptions: ["Teaching life education at the Haiyuan summer camp in Ningxia", "Sharing life education with children", "With fellow participants at the veterinary animal welfare workshop in Xi'an", "Sharing experiences in life education at ACTAsia's 20th anniversary event", "Co-hosting the event with international volunteers", "Receiving the Caring for Life Next Generation Action Award"],
     cyclingCaption: "Teaching an indoor cycling class on stage",
     teamCaption: "With the cycling team’s instructors and students (second row, second from left)",
-    fair: ["25th China International Fair for Investment and Trade · Hailian Global Lounge", "Xiamen · 9 September 2025 · Volunteer interpreter", "Provided on-site interpreting for a session on UK professional services for Chinese companies expanding overseas, supporting exchanges and business introductions between Chinese and UK guests.", "Group photo at the Hailian Global Lounge event (third from left)"],
+    fair: ["25th China International Fair for Investment and Trade · Hailian Global Lounge", "9 Sep 2025 · Volunteer interpreter", "Provided on-site interpreting for a session on UK professional services for Chinese companies expanding overseas, supporting exchanges and business introductions between Chinese and UK guests.", "Group photo at the Hailian Global Lounge event (third from left)"],
     book: ["Volunteered as a translator for Learning to Live Together: Developing Empathy and Critical Thinking, a teaching guide published by Tuanjie Press. Translated Theme 2, “Sentient Beings,” and helped organise and compile supporting materials.", "Cover of Learning to Live Together, volume 6", "Volunteer acknowledgements excerpt (Naihui Chuang)"],
   },
 };

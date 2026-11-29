@@ -137,7 +137,7 @@ function render(locale) {
   language.querySelectorAll("button").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.language === locale));
   });
-  byId("alternate-name").textContent = copy.alternateName || "";
+  byId("alternate-name").textContent = locale === "en" ? copy.alternateName : `（${copy.alternateName}）`;
   const [navLabel, languageLabel, light, dark] = copy.controls;
   byId("nav").setAttribute("aria-label", navLabel);
   language.setAttribute("aria-label", languageLabel);

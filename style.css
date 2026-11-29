@@ -65,6 +65,7 @@ footer { border-top: 1px solid var(--line); display: flex; justify-content: spac
 
 .alternate-name { display: inline-block; margin-inline-start: .55rem; font-size: .43em; font-weight: normal; color: var(--muted); }
 .alternate-name:empty { display: none; }
+:root[lang^="zh"] .alternate-name { margin-inline-start: 0; font-size: inherit; }
 .theme-toggle svg { width: 1.3rem; height: 1.3rem; }
 .theme-sun, [data-theme="dark"] .theme-moon { display: none; }
 [data-theme="dark"] .theme-sun { display: block; }
@@ -175,7 +176,7 @@ h1 { margin: 0; font-size: clamp(2.35rem, 5vw, 3.5rem); line-height: 1.15; }
 .cv-link { gap: .25rem; font-size: .95rem; font-weight: 650; line-height: 1.2; white-space: nowrap; text-decoration: none; }
 .cv-link span { text-decoration: underline; text-underline-offset: .26em; text-decoration-color: var(--line); }
 .cv-link:is(:hover, :focus-visible) span { text-decoration-color: currentColor; }
-.portrait { flex: none; width: clamp(8rem, 30vw, 17rem); height: auto; aspect-ratio: auto; border-radius: .65rem; }
+.portrait { flex: none; width: clamp(7.5rem, 23vw, 13rem); height: auto; aspect-ratio: auto; border-radius: .65rem; }
 
 main > section:not(.hero) {
   grid-template-columns: minmax(8rem, .21fr) minmax(0, 1fr);
@@ -209,7 +210,7 @@ footer { padding-block: 1.4rem 2.2rem; }
 @media (max-width: 600px) {
   .hero { flex-direction: column; align-items: flex-start; gap: 1rem; }
   .hero > div { width: 100%; }
-  .portrait { width: min(100%, 14rem); }
+  .portrait { width: min(100%, 11rem); }
   #biography { font-size: 1.08rem; text-wrap: balance; }
 }
 @media (max-width: 480px) {

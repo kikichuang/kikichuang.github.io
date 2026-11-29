@@ -1,8 +1,8 @@
 const content = {
   "zh-Hans": {
-    name: "莊迺彙", alternateName: "庄乃汇", biography: "来自台湾，目前在厦门大学法学院读本科。",
+    name: "莊迺彙", alternateName: "庄乃汇", biography: "来自台湾，目前就读于厦门大学法学院。",
     focus: "关注环境法与国际法，也参与生命关怀教育。", backTop: "回到顶部",
-    labels: ["关于我", "学术研究", "法律实践", "课堂之外"],
+    labels: ["关于我", "学术研究", "法律与涉外实践", "课堂之外"],
     controls: ["页面导航", "语言", "切换至浅色模式", "切换至深色模式"],
     images: ["庄乃汇的个人照片", "动感单车课堂", "车轮上的节拍微信小程序码"],
     scan: "微信扫码查看「车轮上的节拍」",
@@ -20,12 +20,14 @@ const content = {
     lifeNotes: ["在宁夏海原夏令营参与生命关怀教育，也曾在校园与同学分享可持续生活议题。", "2025年7月至2026年7月担任厦门大学健身社社长，组织动感单车朋辈课堂及跨年、毕业专场。线上社群扩展至6个，累计覆盖近1470名学员，团队发展至22人。带领团队开发「车轮上的节拍」小程序。", "喜欢弹钢琴、拉二胡，也练截拳道、打网球。"],
     photoCaptions: ["在宁夏海原夏令营讲授生命关怀教育", "向小孩子进行生命关怀内容分享", "在西安参加动物福利兽医工作坊，与参会者合影", "在行动亚洲二十周年活动上分享生命关怀教育经历", "与国际志愿者共同主持活动", "获颁「生命关怀下一代行动奖」"],
     cyclingCaption: "在台上进行动感单车教学",
-    teamCaption: "组织厦门大学健身社团建活动",
+    teamCaption: "与单车队老师、同学合影（二排左二）",
+    fair: ["第25届中国国际投资贸易洽谈会·海联会客厅", "厦门 · 2025年9月9日 · 翻译志愿者", "为「英国专业服务赋能中企出海」主题活动提供现场口译，协助中英嘉宾交流与商务对接。", "投洽会海联会客厅活动合影（左三）"],
+    book: ["参与团结出版社教学指导手册《学会共处：同理心与慎辨性思维的养成》的翻译，负责主题二「有感知能力的生命体」及相关资料的整理与编译。", "《学会共处》教学指导手册第六册封面"],
   },
   "zh-Hant": {
-    name: "莊迺彙", alternateName: "庄乃汇", biography: "來自台灣，目前在廈門大學法學院讀大學部。",
+    name: "莊迺彙", alternateName: "庄乃汇", biography: "來自台灣，目前就讀於廈門大學法學院。",
     focus: "關注環境法與國際法，也參與生命關懷教育。", backTop: "回到頂部",
-    labels: ["關於我", "學術研究", "法律實務", "課堂之外"],
+    labels: ["關於我", "學術研究", "法律與涉外實務", "課堂之外"],
     controls: ["頁面導覽", "語言", "切換至淺色模式", "切換至深色模式"],
     images: ["莊迺彙的個人照片", "飛輪課程", "車輪上的節拍微信小程式碼"],
     scan: "用微信掃描「車輪上的節拍」",
@@ -43,12 +45,14 @@ const content = {
     lifeNotes: ["在寧夏海原夏令營參與生命關懷教育，也曾在校園與同學分享永續生活議題。", "2025年7月至2026年7月擔任廈門大學健身社社長，組織飛輪同儕課程及跨年、畢業專場。線上社群擴展至6個，累計涵蓋近1470名學員，團隊發展至22人。帶領團隊開發「車輪上的節拍」小程式。", "喜歡彈鋼琴、拉二胡，也練截拳道、打網球。"],
     photoCaptions: ["在寧夏海原夏令營講授生命關懷教育", "向小孩子進行生命關懷內容分享", "在西安參加動物福利獸醫工作坊，與活動夥伴合影", "在行動亞洲二十週年活動上分享生命關懷教育經歷", "與國際志工共同主持活動", "獲頒「生命關懷下一代行動獎」"],
     cyclingCaption: "在台上進行飛輪教學",
-    teamCaption: "組織廈門大學健身社團隊聚會",
+    teamCaption: "與單車隊老師、同學合影（第二排左二）",
+    fair: ["第25屆中國國際投資貿易洽談會・海聯會客廳", "廈門 · 2025年9月9日 · 翻譯志工", "為「英國專業服務賦能中企出海」主題活動提供現場口譯，協助中英來賓交流與商務對接。", "投洽會海聯會客廳活動合影（左三）"],
+    book: ["參與團結出版社教學指導手冊《學會共處：同理心與慎辨性思維的養成》的翻譯，負責主題二「有感知能力的生命體」及相關資料的整理與編譯。", "《學會共處》教學指導手冊第六冊封面"],
   },
   en: {
-    name: "Naihui Chuang", alternateName: "莊迺彙", biography: "I am from Taiwan and currently study law as an undergraduate at Xiamen University.",
+    name: "Naihui Chuang", alternateName: "莊迺彙", biography: "I am from Taiwan and currently study at Xiamen University School of Law.",
     focus: "I am interested in environmental and international law and also take part in life education programs.", backTop: "Back to top",
-    labels: ["About me", "Academic research", "Legal practice", "Beyond class"],
+    labels: ["About me", "Academic research", "Legal and international experience", "Beyond class"],
     controls: ["Page navigation", "Language", "Switch to light mode", "Switch to dark mode"],
     images: ["Portrait of Naihui Chuang", "Indoor cycling class", "WeChat mini program code for Rhythm on Wheels"],
     scan: "Scan in WeChat to open Rhythm on Wheels",
@@ -66,7 +70,9 @@ const content = {
     lifeNotes: ["Activities include teaching at the Haiyuan summer camp in Ningxia and discussing sustainable living with fellow students on campus.", "From July 2025 to July 2026, Naihui served as president of the Xiamen University Fitness Association and organized peer-led indoor cycling classes and special events for New Year and graduation. The online community expanded to six groups and reached nearly 1,470 participants in total, while the team grew to 22 members. Naihui led the team in developing the Rhythm on Wheels mini program.", "Naihui enjoys playing the piano and erhu, practicing Jeet Kune Do, and playing tennis."],
     photoCaptions: ["Teaching life education at the Haiyuan summer camp in Ningxia", "Sharing life education with children", "With fellow participants at the veterinary animal welfare workshop in Xi'an", "Sharing experiences in life education at ACTAsia's 20th anniversary event", "Co-hosting the event with international volunteers", "Receiving the Caring for Life Next Generation Action Award"],
     cyclingCaption: "Teaching an indoor cycling class on stage",
-    teamCaption: "Organizing a team gathering for the Xiamen University Fitness Association",
+    teamCaption: "With the cycling team’s instructors and students (second row, second from left)",
+    fair: ["25th China International Fair for Investment and Trade · Hailian Global Lounge", "Xiamen · 9 September 2025 · Volunteer interpreter", "Provided on-site interpreting for a session on UK professional services for Chinese companies expanding overseas, supporting exchanges and business introductions between Chinese and UK guests.", "Group photo at the Hailian Global Lounge event (third from left)"],
+    book: ["Volunteered as a translator for Learning to Live Together: Developing Empathy and Critical Thinking, a teaching guide published by Tuanjie Press. Translated Theme 2, “Sentient Beings,” and helped organise and compile supporting materials.", "Cover of Learning to Live Together, volume 6"],
   },
 };
 
@@ -133,6 +139,13 @@ function render(locale) {
   byId("cv-label").textContent = copy.cv;
   byId("cycling-caption").textContent = copy.cyclingCaption;
   byId("team-caption").textContent = copy.teamCaption;
+  const [fairTitle, fairMeta, fairDescription, fairCaption] = copy.fair;
+  byId("fair-title").textContent = fairTitle;
+  byId("fair-meta").textContent = fairMeta;
+  byId("fair-description").textContent = fairDescription;
+  byId("fair-caption").textContent = fairCaption;
+  byId("book-description").textContent = copy.book[0];
+  byId("book-caption").textContent = copy.book[1];
   byId("back-top-label").textContent = copy.backTop;
   language.querySelectorAll("button").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.language === locale));

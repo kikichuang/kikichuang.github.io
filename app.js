@@ -163,7 +163,15 @@ function render(locale) {
   }));
   ids.slice(1).forEach((id, index) => {
     const section = byId(id);
-    section.querySelector("h2").textContent = copy.labels[index + 1];
+    const heading = section.querySelector("h2");
+    const label = copy.labels[index + 1];
+    if (id === "practice" && locale.startsWith("zh")) {
+      const split = label.indexOf("涉外");
+      heading.replaceChildren(label.slice(0, split), document.createElement("wbr"),
+        element("span", label.slice(split), "heading-phrase"));
+    } else {
+      heading.textContent = label;
+    }
     if (id !== "life") renderEntries(section, copy[id], "h3");
   });
   const groups = ["volunteering", "campus", "interests"];

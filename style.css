@@ -297,3 +297,4 @@ footer { padding-block: 1.4rem 2.2rem; }
   object-position: center;
   background: var(--soft);
 }
+.heading-phrase { white-space: nowrap; }

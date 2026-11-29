@@ -287,13 +287,7 @@ footer { padding-block: 1.4rem 2.2rem; }
 .practice-feature img, .book-feature img { width: 100%; height: auto; border-radius: .35rem; }
 .book-feature { margin-top: 1rem; }
 .book-feature p { margin: 0 0 .65rem; }
-.book-feature figure {
-  width: calc((100% - var(--space-paragraph)) / 2);
-  margin-inline: auto;
-}
-@media (max-width: 520px) {
-  .book-feature figure { width: 100%; }
-}
+.book-photos { margin-top: 0; }
 .book-feature img {
   display: block;
   aspect-ratio: 4 / 3;

@@ -17,8 +17,9 @@ const content = {
     ],
     cv: "简历",
     lifeLabels: ["生命关怀与公益", "动感单车", "音乐与运动"],
-    lifeNotes: ["在宁夏海原夏令营参与生命关怀教育，也曾在校园与同学分享可持续生活议题。", "2025年7月至2026年7月担任厦门大学健身社社长，组织动感单车朋辈课堂及跨年、毕业专场。线上社群扩展至6个，累计覆盖近1470名学员，团队发展至22人。带领团队开发「车轮上的节拍」小程序。", "课余喜欢弹钢琴、拉二胡，也练截拳道、打网球。"],
-    photoCaptions: ["在宁夏海原夏令营讲授生命关怀教育", "向小孩子进行生命关怀内容分享", "在西安参加动物福利兽医工作坊，与参会者合影", "在行动亚洲二十周年活动上分享生命关怀教育经历", "获颁「生命关怀下一代行动奖」", "厦门大学健身社团建活动"],
+    lifeNotes: ["在宁夏海原夏令营参与生命关怀教育，也曾在校园与同学分享可持续生活议题。", "2025年7月至2026年7月担任厦门大学健身社社长，组织动感单车朋辈课堂及跨年、毕业专场。线上社群扩展至6个，累计覆盖近1470名学员，团队发展至22人。带领团队开发「车轮上的节拍」小程序。", "喜欢弹钢琴、拉二胡，也练截拳道、打网球。"],
+    photoCaptions: ["在宁夏海原夏令营讲授生命关怀教育", "向小孩子进行生命关怀内容分享", "在西安参加动物福利兽医工作坊，与参会者合影", "在行动亚洲二十周年活动上分享生命关怀教育经历", "获颁「生命关怀下一代行动奖」", "行动亚洲二十周年活动现场合影"],
+    teamCaption: "组织厦门大学健身社团建活动",
   },
   "zh-Hant": {
     name: "莊迺彙", alternateName: "庄乃汇", biography: "來自台灣，目前在廈門大學法學院讀大學部。",
@@ -38,8 +39,9 @@ const content = {
     ],
     cv: "履歷",
     lifeLabels: ["生命關懷與公益", "飛輪", "音樂與運動"],
-    lifeNotes: ["在寧夏海原夏令營參與生命關懷教育，也曾在校園與同學分享永續生活議題。", "2025年7月至2026年7月擔任廈門大學健身社社長，組織飛輪同儕課程及跨年、畢業專場。線上社群擴展至6個，累計涵蓋近1470名學員，團隊發展至22人。帶領團隊開發「車輪上的節拍」小程式。", "課餘喜歡彈鋼琴、拉二胡，也練截拳道、打網球。"],
-    photoCaptions: ["在寧夏海原夏令營講授生命關懷教育", "向小孩子進行生命關懷內容分享", "在西安參加動物福利獸醫工作坊，與活動夥伴合影", "在行動亞洲二十週年活動上分享生命關懷教育經歷", "獲頒「生命關懷下一代行動獎」", "廈門大學健身社團隊聚會"],
+    lifeNotes: ["在寧夏海原夏令營參與生命關懷教育，也曾在校園與同學分享永續生活議題。", "2025年7月至2026年7月擔任廈門大學健身社社長，組織飛輪同儕課程及跨年、畢業專場。線上社群擴展至6個，累計涵蓋近1470名學員，團隊發展至22人。帶領團隊開發「車輪上的節拍」小程式。", "喜歡彈鋼琴、拉二胡，也練截拳道、打網球。"],
+    photoCaptions: ["在寧夏海原夏令營講授生命關懷教育", "向小孩子進行生命關懷內容分享", "在西安參加動物福利獸醫工作坊，與活動夥伴合影", "在行動亞洲二十週年活動上分享生命關懷教育經歷", "獲頒「生命關懷下一代行動獎」", "行動亞洲二十週年活動現場合影"],
+    teamCaption: "組織廈門大學健身社團隊聚會",
   },
   en: {
     name: "Naihui Chuang", alternateName: "莊迺彙", biography: "I am from Taiwan and currently study law as an undergraduate at Xiamen University.",
@@ -59,8 +61,9 @@ const content = {
     ],
     cv: "CV",
     lifeLabels: ["Life education and volunteering", "Indoor cycling", "Music and sports"],
-    lifeNotes: ["Activities include teaching at the Haiyuan summer camp in Ningxia and discussing sustainable living with fellow students on campus.", "From July 2025 to July 2026, Naihui served as president of the Xiamen University Fitness Association and organized peer-led indoor cycling classes and special events for New Year and graduation. The online community expanded to six groups and reached nearly 1,470 participants in total, while the team grew to 22 members. Naihui led the team in developing the Rhythm on Wheels mini program.", "Off campus and between classes, Naihui enjoys playing the piano and erhu, practicing Jeet Kune Do, and playing tennis."],
-    photoCaptions: ["Teaching life education at the Haiyuan summer camp in Ningxia", "Sharing life education with children", "With fellow participants at the veterinary animal welfare workshop in Xi'an", "Sharing experiences in life education at ACTAsia's 20th anniversary event", "Receiving the Caring for Life Next Generation Action Award", "A team gathering for the Xiamen University Fitness Association"],
+    lifeNotes: ["Activities include teaching at the Haiyuan summer camp in Ningxia and discussing sustainable living with fellow students on campus.", "From July 2025 to July 2026, Naihui served as president of the Xiamen University Fitness Association and organized peer-led indoor cycling classes and special events for New Year and graduation. The online community expanded to six groups and reached nearly 1,470 participants in total, while the team grew to 22 members. Naihui led the team in developing the Rhythm on Wheels mini program.", "Naihui enjoys playing the piano and erhu, practicing Jeet Kune Do, and playing tennis."],
+    photoCaptions: ["Teaching life education at the Haiyuan summer camp in Ningxia", "Sharing life education with children", "With fellow participants at the veterinary animal welfare workshop in Xi'an", "Sharing experiences in life education at ACTAsia's 20th anniversary event", "Receiving the Caring for Life Next Generation Action Award", "Group photo at the ACTAsia 20th anniversary event"],
+    teamCaption: "Organizing a team gathering for the Xiamen University Fitness Association",
   },
 };
 
@@ -115,6 +118,7 @@ function render(locale) {
     byId(id).textContent = copy[id];
   }
   byId("cv-label").textContent = copy.cv;
+  byId("team-caption").textContent = copy.teamCaption;
   byId("back-top-label").textContent = copy.backTop;
   language.querySelectorAll("button").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.language === locale));
@@ -140,7 +144,7 @@ function render(locale) {
     group.querySelector("h3").textContent = copy.lifeLabels[index];
     group.querySelector("p").textContent = copy.lifeNotes[index];
   });
-  document.querySelectorAll(".life-photos figcaption").forEach((caption, index) => {
+  document.querySelectorAll("#volunteering .life-photos figcaption").forEach((caption, index) => {
     caption.textContent = copy.photoCaptions[index];
   });
   document.querySelectorAll(".portrait, .cycling img").forEach((img, index) => {

@@ -180,7 +180,7 @@ function render(locale) {
     group.querySelector("h3").textContent = copy.lifeLabels[index];
     group.querySelector("p").textContent = copy.lifeNotes[index];
   });
-  document.querySelectorAll("#volunteering .life-photos figcaption").forEach((caption, index) => {
+  document.querySelectorAll("#volunteering > .life-photos figcaption").forEach((caption, index) => {
     caption.textContent = copy.photoCaptions[index];
   });
   document.querySelectorAll(".portrait, #cycling-photo, #cycling-code").forEach((img, index) => {

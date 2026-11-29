@@ -258,23 +258,26 @@ footer { padding-block: 1.4rem 2.2rem; }
   .hero-intro { --intro-font-size: 1.08rem; }
 }
 
-.life-photos.team-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.team-image {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 4 / 3;
-  border-radius: .35rem;
-  overflow: hidden;
-  background: var(--soft);
+.life-photos.team-gallery {
+  grid-template-columns: minmax(0, 16fr) minmax(0, 9fr);
+  align-items: start;
+  max-width: 40rem;
 }
-.team-image img { width: 100%; height: 100%; object-fit: contain; }
+.team-image img { width: 100%; height: auto; border-radius: .35rem; }
+.team-gallery .team-code {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin-top: .25rem;
+}
+.team-code .team-image { flex: 0 0 4rem; }
 .team-code .team-image img {
-  width: min(66%, 8rem);
-  height: auto;
   background: #fff;
-  padding: .3rem;
+  padding: .2rem;
 }
-@media (max-width: 520px) {
-  .life-photos.team-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .team-code { grid-column: 1 / -1; width: calc((100% - var(--space-paragraph)) / 2); justify-self: center; }
+.team-gallery .team-code figcaption { padding: 0; }
+@media (max-width: 420px) {
+  .life-photos.team-gallery { grid-template-columns: minmax(0, 1fr); }
+  .team-gallery figure:nth-child(2) { width: 65%; }
 }

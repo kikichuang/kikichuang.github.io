@@ -250,3 +250,19 @@ footer { padding-block: 1.4rem 2.2rem; }
 @media (max-width: 520px) {
   .life-photos { grid-template-columns: minmax(0, 1fr); }
 }
+.hero-intro { --intro-font-size: clamp(1.08rem, 2vw, 1.4rem); }
+#biography { font-size: var(--intro-font-size); }
+:root[lang^="zh"] .hero-heading { row-gap: .12rem; align-items: center; }
+:root[lang^="zh"] .hero-heading .alternate-name {
+  grid-column: 1 / -1;
+  font-size: var(--intro-font-size);
+  line-height: var(--reading-leading);
+}
+.life-photos.life-events { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.life-events img { aspect-ratio: 4 / 3; object-fit: contain; background: var(--soft); }
+@media (max-width: 600px) {
+  .hero-intro { --intro-font-size: 1.08rem; }
+}
+@media (max-width: 520px) {
+  .life-photos.life-events { grid-template-columns: minmax(0, 1fr); }
+}
